@@ -1,5 +1,7 @@
 #+title: Digital Art Dreams
 
+[[./badges/license-cc0-1.0.svg]]
+
 #+attr_html: :width 160 :alt Digital Art Dreams logo
 [[file:logo.svg]]
 
